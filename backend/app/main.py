@@ -371,6 +371,8 @@ async def get_social_posts(
     # Mock data matching frontend requirements
     from app.models import SocialEngagement
 
+import utils.transport
+import utils.session
     mock_posts = [
         SocialPostResponse(
             _id="1",

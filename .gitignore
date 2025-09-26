@@ -4,7 +4,6 @@ dist
 dist-ssr
 *.local
 count.txt
-.env
 .nitro
 .tanstack
 .output
@@ -12,3 +11,4 @@ count.txt
 todos.json
 
 __pycache__
+config.bat
